@@ -1,2 +1,6 @@
 # Jose-Felix
-My personal repository.
+##### Computer Science Major
+##### Undergraduate of UC San Diego
+### Interests
+##### Video Games and Coding
+
